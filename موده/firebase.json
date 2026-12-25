@@ -1,0 +1,14 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      ".firebaserc",
+      "firestore.rules",
+      "stitch_cv.zip",
+      "sara_al_mansoor_design_system.md",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
